@@ -751,7 +751,7 @@ def main [
         "NO_TCLTK=YesPlease"
         "NO_GETTEXT=YesPlease"
         "NO_GITWEB=YesPlease"
-        "NO_PREL=YesPlease"
+        "NO_PERL=YesPlease"
         "NO_PYTHON=YesPlease"
         "NO_SVN_TESTS=YesPlease"
         "NO_RUST=YesPlease"
