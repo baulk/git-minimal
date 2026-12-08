@@ -1,7 +1,7 @@
 #!/usr/bin/env nu
 
-const MIMALLOC_VERSION = "3.6.1"
-const MIMALLOC_HASH = "2672e6a99d4579fb4bb32d9de0d63aa424ce600d31fbfaf06eb74d940d2e07a6"
+const MIMALLOC_VERSION = "3.7.2"
+const MIMALLOC_HASH = "17dc88504eeb6afd06608fb3ee9ded73e1b482a8a606fbccf195a0fd3200b7eb"
 
 const ZLIBNG_VERSION = "2.3.3"
 const ZLIBNG_HASH = "f9c65aa9c852eb8255b636fd9f07ce1c406f061ec19a2e7d508b318ca0c907d1"
