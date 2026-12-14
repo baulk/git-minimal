@@ -42,8 +42,8 @@ const PCRE2_VERSION = "10.49"
 const PCRE2_HASH = "929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e557ae"
 
 # https://github.com/libexpat/libexpat/releases/download/R_2_7_3/expat-2.7.3.tar.xz
-const EXPAT_VERSION = "2.10.0"
-const EXPAT_HASH = "c624ba2998fc65df1163a49641ff3f9ab73138b11641d92c86bee0fb01b1bc7f"
+const EXPAT_VERSION = "2.11.0"
+const EXPAT_HASH = "61e7614b602201c28a189dafee78f5bceaee192bbde46a930752ff09cf5542fa"
 
 # https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.gz
 const GIT_VERSION = "2.56.1"
