@@ -38,8 +38,8 @@ const CURL_VERSION = "8.24.0"
 const CURL_HASH = "fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174"
 
 # https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.47/pcre2-10.47.tar.gz
-const PCRE2_VERSION = "10.49"
-const PCRE2_HASH = "929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e557ae"
+const PCRE2_VERSION = "10.50"
+const PCRE2_HASH = "6b82c13aec938cc8187e31d067277160ebd2262524c3ecd2dbf392511d623e4d"
 
 # https://github.com/libexpat/libexpat/releases/download/R_2_7_3/expat-2.7.3.tar.xz
 const EXPAT_VERSION = "2.11.0"
