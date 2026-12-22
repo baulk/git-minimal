@@ -12,8 +12,8 @@ const BROTLI_HASH = "98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67b
 const ZSTD_VERSION = "1.6.0"
 const ZSTD_HASH = "2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8"
 
-const AWSLC_VERSION = "5.17.0"
-const AWSLC_HASH = "c3b70500ed9e693ee9174bf5eb6a0c56210ceed7389dd4b72d0ad1a707836ff5"
+const AWSLC_VERSION = "5.19.0"
+const AWSLC_HASH = "c11806b5b53c781916d31e1e966ba68ee76d5c3ec30e0b11fab25702736a2929"
 
 const OPENSSL_VERSION = "4.1.1"
 const OPENSSL_HASH = "cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62"
@@ -22,16 +22,16 @@ const CARES_VERSION = "1.34.9"
 const CARES_HASH = "9364b70a12eb59a06830fb488d9357f90100dff0d98b23ea3593a183d43e6f2f"
 
 # nghttp2-($NGHTTP2_VERSION).tar.xz
-const NGHTTP2_VERSION = "1.71.0"
-const NGHTTP2_HASH = "c0f55121d88650e4b9227aec28cebaf664d2417ca60fe70be0f8d38829f52116"
+const NGHTTP2_VERSION = "1.72.0"
+const NGHTTP2_HASH = "19c0d906518f5bdd83d15a682380c5feada51af719ba80060d0d8b770ee7ef6e"
 
 # nghttp3-${NGHTTP3_VERSION}.tar.xz
-const NGHTTP3_VERSION = "1.19.0"
-const NGHTTP3_HASH = "228e17f5cc3d4de7bfced9912bd09de30e7f45741cc47503cf88d3fa9209e155"
+const NGHTTP3_VERSION = "1.20.0"
+const NGHTTP3_HASH = "f1a1e398cf4351e9f9949165cb8e5051888762e1c69dc0b0d47deb348d1d7864"
 
 # ngtcp2-${NGTCP2_VERSION}.tar.xz
-const NGTCP2_VERSION = "1.26.0"
-const NGTCP2_HASH = "7804aa0fa1c39942ba322a90805824c37231f7675b08d0c3cc4332858a7b085e"
+const NGTCP2_VERSION = "1.27.0"
+const NGTCP2_HASH = "47a45831928b84f6829834326820b25ecc5728a4971dd1b0cbd7dd4aed99c4d7"
 
 # curl-${CURL_VERSION}.tar.xz
 const CURL_VERSION = "8.24.0"
@@ -45,9 +45,9 @@ const PCRE2_HASH = "929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e5
 const EXPAT_VERSION = "2.11.0"
 const EXPAT_HASH = "61e7614b602201c28a189dafee78f5bceaee192bbde46a930752ff09cf5542fa"
 
-# https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.gz
-const GIT_VERSION = "2.56.1"
-const GIT_HASH = "fd0c0495427dc9ac445fdced8e36bb5eb6f233a14da5db3c6dfd8dcfa7f85761"
+# https://www.kernel.org/pub/software/scm/git/git-2.98.0.tar.gz
+const GIT_VERSION = "2.98.0"
+const GIT_HASH = "c11dc31fe699c007d646d1d109be63afceb6da1e0c33b71b6e0e7bab4b95bca7"
 
 let MIMALLOC_URL = $"https://github.com/microsoft/mimalloc/archive/refs/tags/v($MIMALLOC_VERSION).tar.gz"
 let MIMALLOC_DIRNAME = $"mimalloc-($MIMALLOC_VERSION)"
